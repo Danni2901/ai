@@ -12,7 +12,7 @@ interface EmbeddingProvider
      *
      * @param  string[]  $inputs
      */
-    public function embeddings(array $inputs, ?int $dimensions = null, ?string $model = null): EmbeddingsResponse;
+    public function embeddings(array $inputs, ?int $dimensions = null, ?string $model = null, ?int $timeout = null): EmbeddingsResponse;
 
     /**
      * Get the provider's embedding gateway.
